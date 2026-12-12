@@ -1,0 +1,22 @@
+# nostr-spambots
+
+A public list of Nostr accounts that I (Oscar) have marked as spambots.
+
+This is **my personal list**: accounts I muted by hand in [Kiroku](https://github.com/oluengo/kiroku) after reviewing them. Nobody is added automatically. Use it if it helps you; I make no promises about it.
+
+## The source is the Nostr event
+
+The list lives on Nostr as a NIP-51 people list (kind `30000`, `d` = `spambots`, title «Spambots»), one public `p` tag per account. This repo is only a mirror: every 3 hours a GitHub Action reads the newest event from several relays, checks its signature and writes it here. The Action never signs or publishes anything.
+
+The exact `naddr` of the list and the date of the event are in [`spambots.json`](spambots.json) (`list.naddr`, `list.date`).
+
+## How to use it
+
+- **Nostr apps:** follow or import the list by its `naddr` (any app that supports NIP-51 people lists or mute lists by reference). In Kiroku: viewer settings › «Listas de spam que sigo».
+- **Relays and scripts:** [`spambots.txt`](spambots.txt) has one `npub` per line, sorted. Raw URL:
+  `https://raw.githubusercontent.com/oluengo/nostr-spambots/main/spambots.txt`
+- **More detail:** [`spambots.json`](spambots.json) has each account's `npub`, hex key and the date it entered the list.
+
+## Wrongly listed?
+
+If you think an account is here by mistake, open an issue.
