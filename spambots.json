@@ -1,0 +1,28 @@
+{
+  "list": {
+    "title": "Spambots",
+    "author": "npub1vuf2g6s0mcjr34lhkg2vvtj4x65w29xn28nznw9fhcqcpyr4zc9q6myguj",
+    "naddr": "naddr1qqy8xurpd43x7arnqy28wumn8ghj7un9d3shjtnyv9kh2uewd9hszrthwden5te0dehhxtnvdakqygr8z2jx5r77ysud0aajznrzu4fk4rj3f563uc5m32d7qxqfqagkpgpsgqqqw5cqd605x6",
+    "event_id": "1b2410c5640994dbeb3d46c6722374564113f25ebbd69397570113e6a97fb917",
+    "created_at": 1797400659,
+    "date": "2026-12-16T05:57:39Z",
+    "count": 3
+  },
+  "accounts": [
+    {
+      "npub": "npub15xlnmatycelxxrkz76z0xk0xx28rghc6vtjj2qkvmx25535j98wqhus8xx",
+      "hex": "a1bf3df564c67e630ec2f684f359e6328e345f1a62e52502ccd9954a469229dc",
+      "added": "2026-12-16"
+    },
+    {
+      "npub": "npub1fj586nmg58x442qpsw3q4pc26jsrjt0ajtfe98khgxx5u35cqr7qsfx700",
+      "hex": "4ca87d4f68a1cd5aa80183a20a870ad4a0392dfd92d3929ed7418d4e469800fc",
+      "added": "2026-12-16"
+    },
+    {
+      "npub": "npub1wu7fpe6lu5j6w6k6hejjklkju5yqy05djan8lv4cnfzg8ruevqqq03asdg",
+      "hex": "773c90e75fe525a76adabe652b7ed2e508023e8d97667fb2b89a44838f996000",
+      "added": "2026-12-16"
+    }
+  ]
+}
