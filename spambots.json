@@ -3,10 +3,10 @@
     "title": "Spambots",
     "author": "npub1vuf2g6s0mcjr34lhkg2vvtj4x65w29xn28nznw9fhcqcpyr4zc9q6myguj",
     "naddr": "naddr1qqy8xurpd43x7arnqy28wumn8ghj7un9d3shjtnyv9kh2uewd9hszrthwden5te0dehhxtnvdakqygr8z2jx5r77ysud0aajznrzu4fk4rj3f563uc5m32d7qxqfqagkpgpsgqqqw5cqd605x6",
-    "event_id": "766b2e5e24f1fcfe42af7887aa436edff333a8100f19794f15c0e69d6983d9d7",
-    "created_at": 1797804726,
-    "date": "2026-12-20T22:12:06Z",
-    "count": 5
+    "event_id": "79b05ecf13c413b0a2b182bd18de88f61a4d434473493b4923735d9d31eed28c",
+    "created_at": 1797834572,
+    "date": "2026-12-21T06:29:32Z",
+    "count": 11
   },
   "accounts": [
     {
@@ -15,9 +15,34 @@
       "added": "2026-12-21"
     },
     {
+      "npub": "npub14rwjrxr5g8w04smd958e5rjpwxdgr72cxmzteydpew8zqwghxj4s8rlfx9",
+      "hex": "a8dd21987441dcfac36d2d0f9a0e41719a81f95836c4bc91a1cb8e20391734ab",
+      "added": "2026-12-21"
+    },
+    {
       "npub": "npub15xlnmatycelxxrkz76z0xk0xx28rghc6vtjj2qkvmx25535j98wqhus8xx",
       "hex": "a1bf3df564c67e630ec2f684f359e6328e345f1a62e52502ccd9954a469229dc",
       "added": "2026-12-16"
+    },
+    {
+      "npub": "npub17x3h8x7c5glv547rxddn6dhhy8hzpj6andncqvdhrc24zghwucmsspj7el",
+      "hex": "f1a3739bd8a23eca57c3335b3d36f721ee20cb5d9b678031b71e155122eee637",
+      "added": "2026-12-21"
+    },
+    {
+      "npub": "npub17zh7dcxd6yfmcrsqa28fkrjcn7cj4xlqv9qd3w8yzwmugvzgvnrq6pcz0l",
+      "hex": "f0afe6e0cdd113bc0e00ea8e9b0e589fb12a9be06140d8b8e413b7c4304864c6",
+      "added": "2026-12-21"
+    },
+    {
+      "npub": "npub1czsvylrer29dkypvdhy4deyy4nxjj939jv6gaplweuzpqd08ghfsh8kuwc",
+      "hex": "c0a0c27c791a8adb102c6dc956e484accd29162593348e87eecf041035e745d3",
+      "added": "2026-12-21"
+    },
+    {
+      "npub": "npub1et02m293decw29yxcq9y3xszpfrktqtdz9hk7qzu0v8tp7quwncqnn9mlh",
+      "hex": "cadeada8b16e70e51486c00a489a020a4765816d116f6f005c7b0eb0f81c74f0",
+      "added": "2026-12-21"
     },
     {
       "npub": "npub1fhkfxpgpu9h0untskyfprjgemztp4g6dukf90m24lr7l84vw2dfquy4cnk",
@@ -33,6 +58,11 @@
       "npub": "npub1wu7fpe6lu5j6w6k6hejjklkju5yqy05djan8lv4cnfzg8ruevqqq03asdg",
       "hex": "773c90e75fe525a76adabe652b7ed2e508023e8d97667fb2b89a44838f996000",
       "added": "2026-12-16"
+    },
+    {
+      "npub": "npub1z04axccazh9dnul6ta7u06cf2gtjta8pddpqc5h2tn8uj4dzpagsp4xdd0",
+      "hex": "13ebd3631d15cad9f3fa5f7dc7eb09521725f4e16b420c52ea5ccfc955a20f51",
+      "added": "2026-12-21"
     }
   ]
 }
