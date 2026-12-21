@@ -3,12 +3,17 @@
     "title": "Spambots",
     "author": "npub1vuf2g6s0mcjr34lhkg2vvtj4x65w29xn28nznw9fhcqcpyr4zc9q6myguj",
     "naddr": "naddr1qqy8xurpd43x7arnqy28wumn8ghj7un9d3shjtnyv9kh2uewd9hszrthwden5te0dehhxtnvdakqygr8z2jx5r77ysud0aajznrzu4fk4rj3f563uc5m32d7qxqfqagkpgpsgqqqw5cqd605x6",
-    "event_id": "22153372aeae1b2b4156dd74d7a1c3aec448e0a2c8507c14d7a8ba0cf07a6764",
-    "created_at": 1797452414,
-    "date": "2026-12-16T20:20:14Z",
-    "count": 4
+    "event_id": "766b2e5e24f1fcfe42af7887aa436edff333a8100f19794f15c0e69d6983d9d7",
+    "created_at": 1797804726,
+    "date": "2026-12-20T22:12:06Z",
+    "count": 5
   },
   "accounts": [
+    {
+      "npub": "npub12ay398y3kjfrhpngfara0lryw8e52aq62mja5juuek0df5e3yrpsgjku3v",
+      "hex": "5749129c91b4923b86684f47d7fc6471f345741a56e5da4b9ccd9ed4d33120c3",
+      "added": "2026-12-21"
+    },
     {
       "npub": "npub15xlnmatycelxxrkz76z0xk0xx28rghc6vtjj2qkvmx25535j98wqhus8xx",
       "hex": "a1bf3df564c67e630ec2f684f359e6328e345f1a62e52502ccd9954a469229dc",
