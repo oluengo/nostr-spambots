@@ -3,10 +3,10 @@
     "title": "Spambots",
     "author": "npub1vuf2g6s0mcjr34lhkg2vvtj4x65w29xn28nznw9fhcqcpyr4zc9q6myguj",
     "naddr": "naddr1qqy8xurpd43x7arnqy28wumn8ghj7un9d3shjtnyv9kh2uewd9hszrthwden5te0dehhxtnvdakqygr8z2jx5r77ysud0aajznrzu4fk4rj3f563uc5m32d7qxqfqagkpgpsgqqqw5cqd605x6",
-    "event_id": "79b05ecf13c413b0a2b182bd18de88f61a4d434473493b4923735d9d31eed28c",
-    "created_at": 1797834572,
-    "date": "2026-12-21T06:29:32Z",
-    "count": 11
+    "event_id": "d5c9c33f003c00cda2aaaaae9e66e826ede749fa0b2e111ae7de791aa032248a",
+    "created_at": 1798097746,
+    "date": "2026-12-24T07:35:46Z",
+    "count": 15
   },
   "accounts": [
     {
@@ -35,9 +35,24 @@
       "added": "2026-12-21"
     },
     {
+      "npub": "npub1ajt5tgcq0ktkg9q6v3xmyj9xc084g0fs9et46dhmtt59kyn4xz5qfyk6mr",
+      "hex": "ec9745a3007d9764141a644db248a6c3cf543d302e575d36fb5ae85b127530a8",
+      "added": "2026-12-24"
+    },
+    {
+      "npub": "npub1cl5uz6u9c75ddwwsfepvjp4xlykkauuuvw3lk7vdp8zy5zu3quaqm02htw",
+      "hex": "c7e9c16b85c7a8d6b9d04e42c906a6f92d6ef39c63a3fb798d09c44a0b91073a",
+      "added": "2026-12-24"
+    },
+    {
       "npub": "npub1czsvylrer29dkypvdhy4deyy4nxjj939jv6gaplweuzpqd08ghfsh8kuwc",
       "hex": "c0a0c27c791a8adb102c6dc956e484accd29162593348e87eecf041035e745d3",
       "added": "2026-12-21"
+    },
+    {
+      "npub": "npub1dhau2xwyenuf997g3aqfpv2n49wqsapqj0dxhp59al7ue89m44xqnl82mk",
+      "hex": "6dfbc519c4ccf89297c88f4090b153a95c08742093da6b8685effdcc9cbbad4c",
+      "added": "2026-12-24"
     },
     {
       "npub": "npub1et02m293decw29yxcq9y3xszpfrktqtdz9hk7qzu0v8tp7quwncqnn9mlh",
@@ -53,6 +68,11 @@
       "npub": "npub1fj586nmg58x442qpsw3q4pc26jsrjt0ajtfe98khgxx5u35cqr7qsfx700",
       "hex": "4ca87d4f68a1cd5aa80183a20a870ad4a0392dfd92d3929ed7418d4e469800fc",
       "added": "2026-12-16"
+    },
+    {
+      "npub": "npub1rz4yw4v0f8zynkckwtkf2065aw5u5kfkrg4ueg0q4e7mykpxsldq8npnf7",
+      "hex": "18aa47558f49c449db1672ec953f54eba9ca59361a2bcca1e0ae7db2582687da",
+      "added": "2026-12-24"
     },
     {
       "npub": "npub1wu7fpe6lu5j6w6k6hejjklkju5yqy05djan8lv4cnfzg8ruevqqq03asdg",
