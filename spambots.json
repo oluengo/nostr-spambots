@@ -3,10 +3,10 @@
     "title": "Spambots",
     "author": "npub1vuf2g6s0mcjr34lhkg2vvtj4x65w29xn28nznw9fhcqcpyr4zc9q6myguj",
     "naddr": "naddr1qqy8xurpd43x7arnqy28wumn8ghj7un9d3shjtnyv9kh2uewd9hszrthwden5te0dehhxtnvdakqygr8z2jx5r77ysud0aajznrzu4fk4rj3f563uc5m32d7qxqfqagkpgpsgqqqw5cqd605x6",
-    "event_id": "245c51f9266ef87e0474aa73977adee31b9e75266fabda65df7e1e491a6051f6",
-    "created_at": 1798188266,
-    "date": "2026-12-25T08:44:26Z",
-    "count": 17
+    "event_id": "663b9d35b8d4665efc1f27e0a096c38f4478c0354b708841d89781c694db036d",
+    "created_at": 1798270811,
+    "date": "2026-12-26T07:40:11Z",
+    "count": 20
   },
   "accounts": [
     {
@@ -23,6 +23,11 @@
       "npub": "npub15xlnmatycelxxrkz76z0xk0xx28rghc6vtjj2qkvmx25535j98wqhus8xx",
       "hex": "a1bf3df564c67e630ec2f684f359e6328e345f1a62e52502ccd9954a469229dc",
       "added": "2026-12-16"
+    },
+    {
+      "npub": "npub17txmupea0nxjrtz7ftu0uxfevvvmkfl8fvgxj9rfmzdhut4f7dusv6wdyq",
+      "hex": "f2cdbe073d7ccd21ac5e4af8fe19396319bb27e74b10691469d89b7e2ea9f379",
+      "added": "2026-12-26"
     },
     {
       "npub": "npub17x3h8x7c5glv547rxddn6dhhy8hzpj6andncqvdhrc24zghwucmsspj7el",
@@ -80,6 +85,11 @@
       "added": "2026-12-16"
     },
     {
+      "npub": "npub1rfv86hx8q32m95ha3rn8e52hjnyfu8mxmf0rpw6kfs8nazjnul7qm7mzf7",
+      "hex": "1a587d5cc70455b2d2fd88e67cd15794c89e1f66da5e30bb564c0f3e8a53e7fc",
+      "added": "2026-12-26"
+    },
+    {
       "npub": "npub1rz4yw4v0f8zynkckwtkf2065aw5u5kfkrg4ueg0q4e7mykpxsldq8npnf7",
       "hex": "18aa47558f49c449db1672ec953f54eba9ca59361a2bcca1e0ae7db2582687da",
       "added": "2026-12-24"
@@ -93,6 +103,11 @@
       "npub": "npub1z04axccazh9dnul6ta7u06cf2gtjta8pddpqc5h2tn8uj4dzpagsp4xdd0",
       "hex": "13ebd3631d15cad9f3fa5f7dc7eb09521725f4e16b420c52ea5ccfc955a20f51",
       "added": "2026-12-21"
+    },
+    {
+      "npub": "npub1zkpx72ss4p84kudnyagcey4sl239sv96ack7rmr3jvr8ru7ny8lsuuglms",
+      "hex": "15826f2a10a84f5b71b327518c92b0faa25830baee2de1ec71930671f3d321ff",
+      "added": "2026-12-26"
     }
   ]
 }
