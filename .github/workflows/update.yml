@@ -1,4 +1,4 @@
-name: Actualizar
+name: Update
 
 on:
   schedule:
@@ -9,7 +9,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: actualizar
+  group: update
   cancel-in-progress: false
 
 jobs:
@@ -21,10 +21,25 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install websockets==12.0
+      - name: Test the update script
+        run: python -m unittest discover -s tests -v
+      # Time of the last good read, so a run fails if no list could be read for 7 days.
+      - name: Restore the last good read
+        uses: actions/cache/restore@v4
+        with:
+          path: .state
+          key: last-ok-${{ github.run_id }}
+          restore-keys: last-ok-
       - name: Read the list from Nostr
         env:
           NPUB: ${{ vars.NPUB }}
         run: python scripts/update.py
+      - name: Save the last good read
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: .state
+          key: last-ok-${{ github.run_id }}
       - name: Commit if something changed
         run: |
           git add spambots.txt spambots.json 2>/dev/null || true
@@ -35,4 +50,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Update spambot list ($(python -c 'import json;d=json.load(open("spambots.json"))["list"];print(d["count"],"accounts,",d["date"])'))"
+          git pull --rebase origin main
           git push

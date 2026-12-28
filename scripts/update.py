@@ -11,6 +11,7 @@ import hashlib
 import json
 import os
 import sys
+import time
 
 import websockets
 
@@ -24,6 +25,28 @@ RELAYS = [
     "wss://purplepag.es",
 ]
 TIMEOUT = 12
+MAX_DROP = 0.30          # refuse a list that shrinks by more than this at once
+STALE_DAYS = 7           # fail if no valid list has been read for this long
+STATE = os.path.join(".state", "last-ok")  # time of the last good read (kept in the Actions cache)
+
+
+def notice(kind: str, msg: str) -> None:
+    """Print a GitHub Actions annotation (error/warning) that also reads fine locally."""
+    print(f"::{kind}::{msg}")
+
+
+def mark_read_ok() -> None:
+    os.makedirs(os.path.dirname(STATE), exist_ok=True)
+    with open(STATE, "w") as f:
+        f.write(str(int(time.time())))
+
+
+def days_since_last_read():
+    try:
+        with open(STATE) as f:
+            return (time.time() - int(f.read().strip())) / 86400
+    except (OSError, ValueError):
+        return None
 
 # ---------------------------------------------------------------- bech32 (NIP-19)
 CHARSET = "qpzry9x8gf2tvdw0s3jn54khce6mua7l"
@@ -201,8 +224,14 @@ async def main() -> int:
                 and any(len(t) > 1 and t[0] == "d" and t[1] == LIST_D for t in e.get("tags", [])))
     print(f"{len(relays)} relays, {len(evs)} events, newest: {ev['id'] if ev else 'none'}")
     if ev is None:
-        print("No valid list found; nothing changes.")
+        days = days_since_last_read()
+        if days is None or days > STALE_DAYS:
+            since = "and there is no earlier good read on record" if days is None else f"for {days:.0f} days"
+            notice("error", f"No valid spambot list could be read from any relay {since}; the mirror may be out of date.")
+            return 1
+        notice("warning", f"No valid list found this time (last good read {days:.1f} days ago); nothing changes.")
         return 0
+    mark_read_ok()
 
     old = {}
     if os.path.exists("spambots.json"):
@@ -217,6 +246,14 @@ async def main() -> int:
     pks = sorted({t[1].lower() for t in ev["tags"] if len(t) > 1 and t[0] == "p" and len(t[1]) == 64
                   and all(c in "0123456789abcdefABCDEF" for c in t[1])})
     accounts = sorted(({"npub": hex_to_npub(h), "hex": h, "added": added.get(h, today)} for h in pks), key=lambda a: a["npub"])
+    old_count = len(old.get("accounts", []))
+    if not accounts:
+        notice("error", "The list on Nostr has no accounts; refusing to publish an empty list.")
+        return 1
+    if old_count and len(accounts) < old_count * (1 - MAX_DROP):
+        notice("error", f"The list dropped from {old_count} to {len(accounts)} accounts "
+                        f"(more than {MAX_DROP:.0%} at once); refusing to publish it. Check the list on Nostr.")
+        return 1
     created = dt.datetime.fromtimestamp(ev["created_at"], dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     data = {
         "list": {
