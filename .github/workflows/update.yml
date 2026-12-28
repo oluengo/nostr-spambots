@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "17 */3 * * *"
   workflow_dispatch:
+    inputs:
+      allow_drop:
+        description: "Accept a big drop (more than 30 % of the accounts removed at once, on purpose)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -33,6 +38,7 @@ jobs:
       - name: Read the list from Nostr
         env:
           NPUB: ${{ vars.NPUB }}
+          ALLOW_DROP: ${{ inputs.allow_drop }}
         run: python scripts/update.py
       - name: Save the last good read
         if: always()

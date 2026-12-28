@@ -250,9 +250,13 @@ async def main() -> int:
     if not accounts:
         notice("error", "The list on Nostr has no accounts; refusing to publish an empty list.")
         return 1
-    if old_count and len(accounts) < old_count * (1 - MAX_DROP):
+    allow_drop = os.environ.get("ALLOW_DROP", "").strip().lower() in ("1", "true", "yes")
+    if old_count and len(accounts) < old_count * (1 - MAX_DROP) and allow_drop:
+        notice("warning", f"The list dropped from {old_count} to {len(accounts)} accounts; published because the run was started with “Accept a big drop”.")
+    elif old_count and len(accounts) < old_count * (1 - MAX_DROP):
         notice("error", f"The list dropped from {old_count} to {len(accounts)} accounts "
-                        f"(more than {MAX_DROP:.0%} at once); refusing to publish it. Check the list on Nostr.")
+                        f"(more than {MAX_DROP:.0%} at once); refusing to publish it. Check the list on Nostr; if the drop is "
+                        f"on purpose, run “Update” by hand with “Accept a big drop”.")
         return 1
     created = dt.datetime.fromtimestamp(ev["created_at"], dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     data = {

@@ -64,6 +64,18 @@ class ListSafety(Base):
         self.assertEqual(rc, 0)
         self.assertEqual(self.count(), 14)
 
+    def test_big_drop_is_published_when_accepted(self):
+        with mock.patch.dict(os.environ, {"ALLOW_DROP": "true"}):
+            rc = self.run_with([list_event(5, 1_800_000_000)], old_count=20)
+        self.assertEqual(rc, 0)
+        self.assertEqual(self.count(), 5)
+
+    def test_empty_list_is_refused_even_when_a_drop_is_accepted(self):
+        with mock.patch.dict(os.environ, {"ALLOW_DROP": "true"}):
+            rc = self.run_with([list_event(0, 1_800_000_000)], old_count=20)
+        self.assertNotEqual(rc, 0)
+        self.assertEqual(self.count(), 20)
+
     def test_growth_is_published(self):
         rc = self.run_with([list_event(25, 1_800_000_000)], old_count=20)
         self.assertEqual(rc, 0)
