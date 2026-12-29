@@ -3,10 +3,10 @@
     "title": "Spambots",
     "author": "npub1vuf2g6s0mcjr34lhkg2vvtj4x65w29xn28nznw9fhcqcpyr4zc9q6myguj",
     "naddr": "naddr1qqy8xurpd43x7arnqy28wumn8ghj7un9d3shjtnyv9kh2uewd9hszrthwden5te0dehhxtnvdakqygr8z2jx5r77ysud0aajznrzu4fk4rj3f563uc5m32d7qxqfqagkpgpsgqqqw5cqd605x6",
-    "event_id": "2d2df22b1fb95e2aff8015edf82bc19571221b271b4b4dfd8e5e53ee41b206ab",
-    "created_at": 1798405108,
-    "date": "2026-12-27T20:58:28Z",
-    "count": 22
+    "event_id": "80b308458eb1fbd4affde7dfbf317ba92150d2485290c5d8750ae68f4a2229c9",
+    "created_at": 1798525147,
+    "date": "2026-12-29T06:19:07Z",
+    "count": 25
   },
   "accounts": [
     {
@@ -70,6 +70,11 @@
       "added": "2026-12-24"
     },
     {
+      "npub": "npub1ec0sqvxccxlugkrl8ukt3gpq68sk0ec09eyah6lwk257nhnma8wsxqu74p",
+      "hex": "ce1f0030d8c1bfc4587f3f2cb8a020d1e167e70f2e49dbebeeb2a9e9de7be9dd",
+      "added": "2026-12-29"
+    },
+    {
       "npub": "npub1et02m293decw29yxcq9y3xszpfrktqtdz9hk7qzu0v8tp7quwncqnn9mlh",
       "hex": "cadeada8b16e70e51486c00a489a020a4765816d116f6f005c7b0eb0f81c74f0",
       "added": "2026-12-21"
@@ -90,6 +95,11 @@
       "added": "2026-12-16"
     },
     {
+      "npub": "npub1hmfgzj5dgzsu64xnkrtlap7lafrgpsg837uzlylp57jz3qjzlassflwrvs",
+      "hex": "bed2814a8d40a1cd54d3b0d7fe87dfea4680c1078fb82f93e1a7a4288242ff61",
+      "added": "2026-12-29"
+    },
+    {
       "npub": "npub1nzf3vtvmn5yyvpkz3vsmtvyselehfqksdsp7xu4h5n8lflvcyjyqz5l2pm",
       "hex": "9893162d9b9d084606c28b21b5b090cff37482d06c03e372b7a4cff4fd982488",
       "added": "2026-12-28"
@@ -103,6 +113,11 @@
       "npub": "npub1rz4yw4v0f8zynkckwtkf2065aw5u5kfkrg4ueg0q4e7mykpxsldq8npnf7",
       "hex": "18aa47558f49c449db1672ec953f54eba9ca59361a2bcca1e0ae7db2582687da",
       "added": "2026-12-24"
+    },
+    {
+      "npub": "npub1su63tnw7p5v8dwt0jpfpyngx3ylazgeu5yz8k0cnv9rqzxwaddaq6aeft5",
+      "hex": "873515cdde0d1876b96f9052124d06893fd1233ca1047b3f1361460119dd6b7a",
+      "added": "2026-12-29"
     },
     {
       "npub": "npub1wu7fpe6lu5j6w6k6hejjklkju5yqy05djan8lv4cnfzg8ruevqqq03asdg",
