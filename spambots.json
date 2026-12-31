@@ -3,10 +3,10 @@
     "title": "Spambots",
     "author": "npub1vuf2g6s0mcjr34lhkg2vvtj4x65w29xn28nznw9fhcqcpyr4zc9q6myguj",
     "naddr": "naddr1qqy8xurpd43x7arnqy28wumn8ghj7un9d3shjtnyv9kh2uewd9hszrthwden5te0dehhxtnvdakqygr8z2jx5r77ysud0aajznrzu4fk4rj3f563uc5m32d7qxqfqagkpgpsgqqqw5cqd605x6",
-    "event_id": "aaedf5206ad3af9bbeebab3ea334dd93dd004e9c7e033a382229271328265fa9",
-    "created_at": 1798665799,
-    "date": "2026-12-30T21:23:19Z",
-    "count": 27
+    "event_id": "53d96f721e0033c63af11245cf4e31e137ccd231964cadcb1b761a3cf062f39d",
+    "created_at": 1798710637,
+    "date": "2026-12-31T09:50:37Z",
+    "count": 31
   },
   "accounts": [
     {
@@ -35,6 +35,11 @@
       "added": "2026-12-16"
     },
     {
+      "npub": "npub160qf87h75gwt84tveuhnyafcpt9xse3s206l4zgq6v08d0r749mqm4un2m",
+      "hex": "d3c093fafea21cb3d56ccf2f3275380aca68663053f5fa8900d31e76bc7ea976",
+      "added": "2026-12-31"
+    },
+    {
       "npub": "npub17txmupea0nxjrtz7ftu0uxfevvvmkfl8fvgxj9rfmzdhut4f7dusv6wdyq",
       "hex": "f2cdbe073d7ccd21ac5e4af8fe19396319bb27e74b10691469d89b7e2ea9f379",
       "added": "2026-12-26"
@@ -48,6 +53,11 @@
       "npub": "npub17zh7dcxd6yfmcrsqa28fkrjcn7cj4xlqv9qd3w8yzwmugvzgvnrq6pcz0l",
       "hex": "f0afe6e0cdd113bc0e00ea8e9b0e589fb12a9be06140d8b8e413b7c4304864c6",
       "added": "2026-12-21"
+    },
+    {
+      "npub": "npub1a64tg5ltt8j690254y3pzfgw9kfa44pa7alcr9gvnt54jnfcjxvqhgv7g8",
+      "hex": "eeaab453eb59e5a2bd54a92211250e2d93dad43df77f81950c9ae9594d389198",
+      "added": "2026-12-31"
     },
     {
       "npub": "npub1afamrw5030mguhqn4vu7w63mdnpr8k0uvxeucwnsga388a6ky7ds946q67",
@@ -100,6 +110,11 @@
       "added": "2026-12-16"
     },
     {
+      "npub": "npub1ha8ftvlj73enwek8ge3wgrnp50tfhql23xcs6mundxzxq2649xqq4zgp66",
+      "hex": "bf4e95b3f2f4733766c74662e40e61a3d69b83ea89b10d6f936984602b552980",
+      "added": "2026-12-31"
+    },
+    {
       "npub": "npub1hmfgzj5dgzsu64xnkrtlap7lafrgpsg837uzlylp57jz3qjzlassflwrvs",
       "hex": "bed2814a8d40a1cd54d3b0d7fe87dfea4680c1078fb82f93e1a7a4288242ff61",
       "added": "2026-12-29"
@@ -118,6 +133,11 @@
       "npub": "npub1rfv86hx8q32m95ha3rn8e52hjnyfu8mxmf0rpw6kfs8nazjnul7qm7mzf7",
       "hex": "1a587d5cc70455b2d2fd88e67cd15794c89e1f66da5e30bb564c0f3e8a53e7fc",
       "added": "2026-12-26"
+    },
+    {
+      "npub": "npub1rsyazf68k5fct0czvwqj0g3pk720j3kveycht45yhl5fmtfgazksxfr6kc",
+      "hex": "1c09d12747b51385bf02638127a221b794f946ccc93175d684bfe89dad28e8ad",
+      "added": "2026-12-31"
     },
     {
       "npub": "npub1rz4yw4v0f8zynkckwtkf2065aw5u5kfkrg4ueg0q4e7mykpxsldq8npnf7",
